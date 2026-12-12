@@ -21,3 +21,22 @@ To foster and strengthen collaboration between the health sector and engineering
 To be a leading laboratory at national and international levels in health systems engineering research, promoting the continuous improvement of partner organizations in the public and private health sectors. In addition, to train professionals of excellence, prepared to face and solve the emerging challenges in the health field.
 
 ---
+---
+### HSE Lab Seminar Series <a id="seminars"></a>
+A biweekly, hybrid brown-bag seminar (on-site at the Viña del Mar campus and online) where faculty, graduate students, and invited guests share their work in health systems engineering. The 2026 season included five sessions and more than 40 participants.
+
+| # | Date | Speaker | Title | Poster |
+|---|------|---------|-------|--------|
+| 1 | Oct 15, 2026 | Joris van de Klundert (UAI) | How good can your survival model be despite a low C Index? | – |
+| 2 | Oct 29, 2026 | Josefa Bravo (UAI) | Predictive Modeling of Breast Cancer Surgical Times: A Machine Learning Approach to Improve Operating Room Efficiency | [View](/assets/img/seminars/2026-10-29_bravo.jpg) |
+| 3 | Nov 12, 2026 | Valeria Leiva (Universidad de los Andes) | Novel Influence Diagnostics in Multistate Models for Breast Cancer | [View](/assets/img/seminars/2026-11-12_leiva.jpg) |
+| 4 | Nov 26, 2026 | Christian Araya (PUCV) | Miles de genes, pocos pacientes: el desafío de encontrar señales de severidad en pacientes con hantavirus | [View](/assets/img/seminars/2026-11-26_araya.jpg) |
+| 5 | Dec 10, 2026 | Tomás Garnham (UAI) | Modelo estocástico de dos etapas para la asignación y ruteo de profesionales de la salud en atención domiciliaria | [View](/assets/img/seminars/2026-12-10_garnham.jpg) |
+
+<div class="row mt-3">
+  <div class="col-6 col-md-3 mb-3"><a href="/assets/img/seminars/2026-10-29_bravo.jpg"><img src="/assets/img/seminars/2026-10-29_bravo.jpg" class="img-fluid rounded z-depth-1" alt="Seminar 2 poster"></a></div>
+  <div class="col-6 col-md-3 mb-3"><a href="/assets/img/seminars/2026-11-12_leiva.jpg"><img src="/assets/img/seminars/2026-11-12_leiva.jpg" class="img-fluid rounded z-depth-1" alt="Seminar 3 poster"></a></div>
+  <div class="col-6 col-md-3 mb-3"><a href="/assets/img/seminars/2026-11-26_araya.jpg"><img src="/assets/img/seminars/2026-11-26_araya.jpg" class="img-fluid rounded z-depth-1" alt="Seminar 4 poster"></a></div>
+  <div class="col-6 col-md-3 mb-3"><a href="/assets/img/seminars/2026-12-10_garnham.jpg"><img src="/assets/img/seminars/2026-12-10_garnham.jpg" class="img-fluid rounded z-depth-1" alt="Seminar 5 poster"></a></div>
+</div>
+
