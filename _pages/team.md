@@ -5,7 +5,7 @@ title: Team
 page-title: HSE Lab
 description: Members of the Health Systems Engineering Laboratory (HSE Lab).
 nav: true
-nav_order: 8
+nav_order: 9
 nav_rank:
 ---
 

@@ -28,4 +28,4 @@ To be a leading laboratory at national and international levels in health system
 ---
 ---
 ### HSE Lab Seminar Series
-A biweekly, hybrid seminar where faculty, graduate students, and invited guests share their work in health systems engineering. See all sessions, posters, and photos in **[Talks & Seminars](/talk/#seminars)**.
+A biweekly, hybrid seminar where faculty, graduate students, and invited guests share their work in health systems engineering. See all sessions, posters, and photos in the **[Seminar Series](/seminars/)** page.
