@@ -41,8 +41,8 @@ Five sessions between October and December 2026, with more than 40 participants 
 #### Photos from the last session of the season (December 10, 2026)
 
 <div class="row mt-3">
-  <div class="col-12 col-md-6 mb-3"><a href="/assets/img/seminars/seminar_2026-12-10_1.jpg?v=2"><img src="/assets/img/seminars/seminar_2026-12-10_1.jpg?v=2" class="img-fluid rounded z-depth-1" alt="HSE Lab seminar, December 10, 2026"></a></div>
-  <div class="col-12 col-md-6 mb-3"><a href="/assets/img/seminars/seminar_2026-12-10_2.jpg?v=2"><img src="/assets/img/seminars/seminar_2026-12-10_2.jpg?v=2" class="img-fluid rounded z-depth-1" alt="HSE Lab seminar, December 10, 2026"></a></div>
-  <div class="col-12 col-md-6 mb-3"><a href="/assets/img/seminars/seminar_2026-12-10_3.jpg?v=2"><img src="/assets/img/seminars/seminar_2026-12-10_3.jpg?v=2" class="img-fluid rounded z-depth-1" alt="HSE Lab seminar, December 10, 2026"></a></div>
-  <div class="col-12 col-md-6 mb-3"><a href="/assets/img/seminars/seminar_2026-12-10_4.jpg?v=2"><img src="/assets/img/seminars/seminar_2026-12-10_4.jpg?v=2" class="img-fluid rounded z-depth-1" alt="HSE Lab seminar, December 10, 2026"></a></div>
+  <div class="col-6 mb-3"><a href="/assets/img/seminars/seminar_2026-12-10_1.jpg?v=2"><img src="/assets/img/seminars/seminar_2026-12-10_1.jpg?v=2" class="img-fluid rounded z-depth-1" alt="HSE Lab seminar, December 10, 2026"></a></div>
+  <div class="col-6 mb-3"><a href="/assets/img/seminars/seminar_2026-12-10_2.jpg?v=2"><img src="/assets/img/seminars/seminar_2026-12-10_2.jpg?v=2" class="img-fluid rounded z-depth-1" alt="HSE Lab seminar, December 10, 2026"></a></div>
+  <div class="col-6 mb-3"><a href="/assets/img/seminars/seminar_2026-12-10_3.jpg?v=2"><img src="/assets/img/seminars/seminar_2026-12-10_3.jpg?v=2" class="img-fluid rounded z-depth-1" alt="HSE Lab seminar, December 10, 2026"></a></div>
+  <div class="col-6 mb-3"><a href="/assets/img/seminars/seminar_2026-12-10_4.jpg?v=2"><img src="/assets/img/seminars/seminar_2026-12-10_4.jpg?v=2" class="img-fluid rounded z-depth-1" alt="HSE Lab seminar, December 10, 2026"></a></div>
 </div>
