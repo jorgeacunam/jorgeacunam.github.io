@@ -86,7 +86,7 @@ nav_rank:
 </style>
 
 <div style="text-align: center; margin-bottom: 1.5rem;">
-  <img src="/assets/img/hselab_team_2026.jpg" alt="HSE Lab team, December 2026" style="max-width: 100%; width: 800px;" class="rounded" />
+  <img src="/assets/img/hselab_team_2026.jpg?v=3" alt="HSE Lab team, December 2026" style="max-width: 100%; width: 800px;" class="rounded" />
   <p class="text-muted"><small>HSE Lab team, December 2026.</small></p>
 </div>
 
