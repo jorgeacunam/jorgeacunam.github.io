@@ -8,9 +8,12 @@ nav_order: 8
 ---
 
 <div class="card mb-4">
-  <div class="card-body">
+  <div class="card-body d-flex align-items-center">
+    <img src="/assets/img/hselab_logo.svg" alt="HSE Lab logo" style="width: 72px; height: 72px; margin-right: 16px; flex-shrink: 0;" />
+    <div>
     <p class="mb-1"><strong>Organized by the HSE Lab</strong></p>
     <p class="mb-0">Faculty, graduate students, and guests from academia and practice share their work in health systems engineering. Want to present? <a href="mailto:jorge.acuna@uai.cl?subject=HSE%20Lab%20Seminar%20Series">Contact us</a>.</p>
+    </div>
   </div>
 </div>
 
