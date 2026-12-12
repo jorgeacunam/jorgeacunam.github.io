@@ -9,7 +9,7 @@ nav_order: 8
 
 <div class="card mb-4">
   <div class="card-body">
-    <p class="mb-1"><strong>Organized by the HSE Lab</strong> · Hybrid (Campus Viña del Mar + Zoom) · Thursdays 13:00–14:00</p>
+    <p class="mb-1"><strong>Organized by the HSE Lab</strong></p>
     <p class="mb-0">Faculty, graduate students, and guests from academia and practice share their work in health systems engineering. Want to present? <a href="mailto:jorge.acuna@uai.cl?subject=HSE%20Lab%20Seminar%20Series">Contact us</a>.</p>
   </div>
 </div>
