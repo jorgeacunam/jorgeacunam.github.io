@@ -3,24 +3,24 @@ layout: about
 lang: es
 permalink: /members/about_matias
 inline: false
-group: Estudiantes de Pregrado
-group_rank: 3
-group_order: 1
+group: Exalumnos
+group_rank: 5
+group_order: 7
 external: true
 
 
-title: Matías 
-description: Estudiante de Pregrado – Investigación Dirigida
+title: Matías Palma
+description: Investigación Dirigida de Pregrado, UAI
 lastname: Palma
 publications: 
 
 
 teaser: >
-    Matías Palma Escobar es estudiante de cuarto año de Ingeniería Civil Industrial en la Universidad Adolfo Ibáñez, Chile. Le apasionan la matemática aplicada y las ciencias de la decisión, con especial interés en la optimización robusta y sus aplicaciones. Actualmente desarrolla modelos para abordar la incertidumbre en sistemas complejos, mejorando la eficiencia y la confiabilidad en la asignación de recursos. Junto a Agostino Ansaldo (estudiante de magíster en Ingeniería Industrial) y bajo la supervisión del profesor Jorge Acuña, trabaja en la asignación y programación de las prestaciones quirúrgicas para mejorar la eficiencia y los resultados para los pacientes, explorando métodos avanzados de optimización que permitan tomar mejores decisiones basadas en datos.
+    Matías Palma Escobar es estudiante de Ingeniería Civil Industrial en la Universidad Adolfo Ibáñez, Chile. Le apasionan la matemática aplicada y las ciencias de la decisión, con especial interés en la optimización robusta y sus aplicaciones. En el HSE Lab, junto a Agostino Ansaldo (estudiante de magíster en Ingeniería Industrial) y bajo la supervisión del profesor Jorge Acuña, trabajó en la asignación y programación de las prestaciones quirúrgicas, desarrollando modelos de optimización bajo incertidumbre para mejorar la eficiencia y los resultados para los pacientes.
 
 profile:
     name: Matías Palma
-    position: Estudiante de Pregrado – Investigación Dirigida
+    position: Investigación Dirigida de Pregrado, UAI
     align: right
     image: matias.jpg
     email: matipalma@alumnos.uai.cl
