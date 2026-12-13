@@ -23,6 +23,6 @@ Fomentar y fortalecer la colaboración entre el sector salud y la investigación
 
 ---
 #### Visión
-Ser un laboratorio líder, a nivel nacional e internacional, en investigación en ingeniería de sistemas de salud, que promueva la mejora continua de las instituciones colaboradoras de los sectores público y privado de la salud. Asimismo, formar profesionales de excelencia, preparados para enfrentar y resolver los desafíos emergentes en el ámbito de la salud.
+Ser un laboratorio líder, a nivel nacional e internacional, en investigación en ingeniería de sistemas de salud, que promueva la mejora continua de las instituciones colaboradoras del sector sanitario público y privado. Asimismo, formar profesionales de excelencia, preparados para enfrentar y resolver los desafíos emergentes del ámbito sanitario.
 
 ---
