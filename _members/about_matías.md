@@ -1,5 +1,6 @@
 ---
 layout: about
+permalink: /members/about_matias
 inline: false
 group: Undergraduate Students
 group_rank: 3
