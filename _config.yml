@@ -268,6 +268,7 @@ plugins:
   - jekyll-link-attributes
   - jekyll-minifier
   - jekyll-paginate-v2
+  - jekyll-polyglot
   - jekyll-regex-replace
   - jekyll/scholar
   - jekyll-sitemap
@@ -275,6 +276,14 @@ plugins:
   - jekyll-toc
   - jekyll-twitter-plugin
   - jemoji
+
+# Multi-language (jekyll-polyglot): English is the default; Spanish lives under /es/.
+# Pages, news and team profiles with `lang: es` replace the English version in /es/.
+# Anything without a Spanish version (e.g. CV, publications) falls back to English.
+languages: ["en", "es"]
+default_lang: "en"
+exclude_from_localization: ["assets", "robots.txt", "sitemap.xml", "feed.xml"]
+parallel_localization: false
 
 # Sitemap settings
 defaults:
