@@ -19,7 +19,7 @@ nav_order: 8
 
 ### 2026 – Season 1
 
-Five sessions between October and December 2026, with more than 40 participants on-site and online.
+Five sessions between October and December 2026, with more than 40 participants on-site and online at the closing session alone.
 
 | # | Date | Speaker | Title | Poster |
 |---|------|---------|-------|--------|
