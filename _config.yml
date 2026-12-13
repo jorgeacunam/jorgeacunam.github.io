@@ -8,7 +8,7 @@ middle_name: A.
 last_name: Acuña
 email: jorge.acuna@uai.cl
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Assistant Professor at Universidad Adolfo Ibáñez and director of the Health Systems Engineering Lab (HSE Lab). Operations research for healthcare decision-making.
+  Health Systems Engineering Lab (HSE Lab). Operations research for healthcare decision-making.
 footer_text: >
   keywords: Operations Research, Healthcare Decision-making
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
