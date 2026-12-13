@@ -1306,3 +1306,38 @@ ninja-keys::part(ninja-input-wrapper) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
 }
+
+// Language switch (EN | ES) in the navbar
+.navbar .lang-switch .nav-link {
+  white-space: nowrap;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+}
+.navbar .lang-switch .lang-current {
+  font-weight: 700;
+  color: var(--global-theme-color);
+}
+.navbar .lang-switch .lang-option {
+  color: var(--global-text-color-light);
+}
+.navbar .lang-switch .lang-option:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+.navbar .lang-switch .lang-sep {
+  margin: 0 0.35rem;
+  color: var(--global-text-color-light);
+}
+
+// Keep navbar labels on one line (e.g. "HSE Lab", "Seminar Series")
+@media (min-width: 992px) {
+  .navbar .navbar-nav .nav-link {
+    white-space: nowrap;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar .navbar-nav .nav-item .nav-link {
+    padding-left: 0.4rem;
+    padding-right: 0.4rem;
+  }
+}
