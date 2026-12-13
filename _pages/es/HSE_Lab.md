@@ -19,7 +19,7 @@ El Laboratorio de Ingeniería de Sistemas de Salud (HSE Lab, por sus siglas en i
 
 ---
 ### Misión
-Fomentar y fortalecer la colaboración entre el sector salud y la investigación en ingeniería; promover el desarrollo de investigación traslacional que mejore la eficiencia y la efectividad de los sistemas de salud; y ofrecer oportunidades de formación a ingenieros y profesionales de la salud, impulsando el desarrollo de soluciones innovadoras con un enfoque basado en la investigación.
+Fomentar y fortalecer la colaboración entre el sector salud y la investigación en ingeniería; promover el desarrollo de investigación traslacional que mejore la eficiencia y la efectividad de la atención sanitaria; y ofrecer oportunidades de formación a ingenieros y profesionales del área clínica y de gestión, impulsando el desarrollo de soluciones innovadoras basadas en la investigación.
 
 ---
 #### Visión
