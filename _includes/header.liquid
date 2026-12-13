@@ -136,7 +136,7 @@
                   {%- if tongue == site.active_lang -%}
                     <span class="lang-current" lang="{{ tongue }}">{{ tongue | upcase }}</span>
                   {%- else -%}
-                    <a class="lang-option" lang="{{ tongue }}" hreflang="{{ tongue }}" {% static_href %}href="{% if tongue == site.default_lang %}{{ site.baseurl }}{{ page.url }}{% else %}{{ site.baseurl }}/{{ tongue }}{{ page.url }}{% endif %}"{% endstatic_href %}>{{ tongue | upcase }}</a>
+                    <a class="lang-option" lang="{{ tongue }}" hreflang="{{ tongue }}" onclick="try{localStorage.setItem('hselab_lang','{{ tongue }}')}catch(e){}" {% static_href %}href="{% if tongue == site.default_lang %}{{ site.baseurl }}{{ page.url }}{% else %}{{ site.baseurl }}/{{ tongue }}{{ page.url }}{% endif %}"{% endstatic_href %}>{{ tongue | upcase }}</a>
                   {%- endif -%}
                 {%- endfor -%}
               </span>

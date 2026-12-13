@@ -1,3 +1,22 @@
+{% if site.languages and site.active_lang == site.default_lang %}
+  <!-- Open the Spanish version by default for visitors whose browser prefers Spanish.
+       A manual choice with the EN | ES switch is remembered and always wins. -->
+  <script>
+    (function () {
+      try {
+        var pref = null;
+        try { pref = localStorage.getItem('hselab_lang'); } catch (e) {}
+        if (pref) return;
+        if (navigator.webdriver || /bot|crawl|spider|slurp|facebookexternalhit|linkedinbot|whatsapp/i.test(navigator.userAgent)) return;
+        if (document.referrer && document.referrer.indexOf(location.protocol + '//' + location.host) === 0) return;
+        var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+        if (!/^es\b/i.test(langs[0] || '')) return;
+        if (location.pathname.indexOf('/es/') === 0 || location.pathname === '/es') return;
+        location.replace('/es' + location.pathname + location.search + location.hash);
+      } catch (e) {}
+    })();
+  </script>
+{% endif %}
 <!-- Metadata, OpenGraph and Schema.org -->
 {% include metadata.liquid %}
 
