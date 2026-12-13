@@ -1,6 +1,6 @@
 <header>
   <!-- Nav Bar -->
-  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+  <nav id="navbar" class="navbar navbar-light navbar-expand-lg {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
       {% if page.permalink != '/' %}
         {% assign is_team = (page.permalink == "/team.html") or (page.url == "/team.html") or
@@ -110,7 +110,7 @@
                 <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
                   {% if p.permalink contains '/blog/' %}{% assign url = '/blog/' %} {% else %}{% assign url = p.url %}{% endif %}
                   <a class="nav-link" href="{{ url | relative_url }}">
-                    {{- p.title }}
+                    {{- p.nav_title | default: p.title }}
                     {% if page.url contains p.url %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
@@ -125,6 +125,21 @@
               <button id="search-toggle" title="Search" onclick="openSearchModal()">
                 <span class="nav-link">ctrl k <i class="ti ti-search"></i></span>
               </button>
+            </li>
+          {% endif %}
+          {% if site.languages and site.languages.size > 1 %}
+            <!-- Language switch -->
+            <li class="nav-item lang-switch" title="{{ site.data.i18n[site.active_lang].language_switch }}">
+              <span class="nav-link">
+                {%- for tongue in site.languages -%}
+                  {%- if forloop.index > 1 %}<span class="lang-sep">|</span>{% endif -%}
+                  {%- if tongue == site.active_lang -%}
+                    <span class="lang-current" lang="{{ tongue }}">{{ tongue | upcase }}</span>
+                  {%- else -%}
+                    <a class="lang-option" lang="{{ tongue }}" hreflang="{{ tongue }}" {% static_href %}href="{% if tongue == site.default_lang %}{{ site.baseurl }}{{ page.url }}{% else %}{{ site.baseurl }}/{{ tongue }}{{ page.url }}{% endif %}"{% endstatic_href %}>{{ tongue | upcase }}</a>
+                  {%- endif -%}
+                {%- endfor -%}
+              </span>
             </li>
           {% endif %}
           {% if site.enable_darkmode %}
