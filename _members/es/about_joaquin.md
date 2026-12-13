@@ -10,7 +10,7 @@ external: true
 
 
 title: Joaquín Herrera
-description: Estudiante de Pregrado en Investigación Dirigida
+description: Estudiante de Pregrado – Investigación Dirigida
 lastname: Herrera
 publications: 
 
@@ -20,7 +20,7 @@ teaser: >
 
 profile:
     name: Joaquín Herrera
-    position: Estudiante de Pregrado en Investigación Dirigida
+    position: Estudiante de Pregrado – Investigación Dirigida
     align: right
     image: joaquin.jpg
     email: joaquherrera@alumnos.uai.cl

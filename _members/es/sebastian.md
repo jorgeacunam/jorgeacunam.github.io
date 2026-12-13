@@ -16,7 +16,7 @@ publications:
 
 
 teaser: >
-    Sebastián Moreno obtuvo su Ph.D. en Ciencias de la Computación en Purdue University en 2014. Luego se incorporó a la Universidad Adolfo Ibáñez, donde es Profesor Asociado. Su área de investigación es la ciencia de datos. Actualmente desarrolla y aplica modelos de machine learning y deep learning a datos de transporte, psicológicos y de percepción remota. También estudia la capacidad teórica de los modelos de deep learning para transferir patrones aprendidos entre distintos dominios. Sebastián ha graduado a más de 15 estudiantes de magíster, ha publicado más de 40 artículos, ha participado en más de 18 proyectos y ha integrado el comité de programa de más de 50 congresos del área de machine learning, entre ellos NeurIPS, WWW, ICDM y AAAI.
+    Sebastián Moreno obtuvo su Ph.D. en Ciencias de la Computación en Purdue University en 2014. Luego se incorporó a la Universidad Adolfo Ibáñez, donde es Profesor Asociado. Su área de investigación es la ciencia de datos. Actualmente desarrolla y aplica modelos de aprendizaje automático y aprendizaje profundo a datos de transporte, psicológicos y de percepción remota. También estudia la capacidad teórica de los modelos de aprendizaje profundo para transferir patrones aprendidos entre distintos dominios. Sebastián ha graduado a más de 15 estudiantes de magíster, ha publicado más de 40 artículos, ha participado en más de 18 proyectos y ha integrado el comité de programa de más de 50 congresos del área del aprendizaje automático, entre ellos NeurIPS, WWW, ICDM y AAAI.
 
 profile:
     name: Sebastián Moreno, Ph.D.

@@ -16,7 +16,7 @@ publications:
 
 
 teaser: >
-    Sofía Zúñiga Ayala obtuvo el grado de Magíster en Ciencias de la Ingeniería (línea de Ingeniería Industrial) en la Universidad Adolfo Ibáñez en diciembre de 2025, bajo la supervisión de Jorge Acuña, Ph.D. Su tesis, "Strategic Allocation of Field Hospitals to Reduce Non-GES Waiting Lists in Chile", se enfocó en la gestión y optimización de recursos en sistemas públicos de salud. Su trabajo abarca la optimización multiobjetivo y robusta aplicada a la asignación de recursos sanitarios y a la gestión de listas de espera hospitalarias, con el objetivo de mejorar la eficiencia y la resiliencia de los servicios públicos de salud.
+    Sofía Zúñiga Ayala obtuvo el grado de Magíster en Ciencias de la Ingeniería (línea de Ingeniería Industrial) en la Universidad Adolfo Ibáñez en diciembre de 2025, bajo la supervisión del profesor Jorge Acuña. Su tesis, "Strategic Allocation of Field Hospitals to Reduce Non-GES Waiting Lists in Chile", se enfocó en la gestión y optimización de recursos en sistemas públicos de salud. Su trabajo abarca la optimización multiobjetivo y robusta aplicada a la asignación de recursos sanitarios y a la gestión de listas de espera hospitalarias, con el objetivo de mejorar la eficiencia y la resiliencia de los servicios públicos de salud.
 
 profile:
     name: Sofía Zúñiga

@@ -16,7 +16,7 @@ publications:
 
 
 teaser: >
-    Magdalena Sepúlveda Lavanchy es estudiante de Ingeniería Civil Industrial y del Magíster en Ciencia de Datos de la Universidad Adolfo Ibáñez. Bajo la supervisión del Dr. Jorge Acuña, su investigación aplica Machine Learning al desarrollo de modelos predictivos para estimar tiempos quirúrgicos. Su objetivo principal es generalizar estas predicciones a múltiples especialidades quirúrgicas para optimizar la planificación hospitalaria.
+    Magdalena Sepúlveda Lavanchy es estudiante de Ingeniería Civil Industrial y del Magíster en Ciencia de Datos de la Universidad Adolfo Ibáñez. Bajo la supervisión del Dr. Jorge Acuña, su investigación aplica técnicas de aprendizaje automático al desarrollo de modelos predictivos para estimar tiempos quirúrgicos. Su objetivo principal es generalizar estas predicciones a múltiples especialidades quirúrgicas para optimizar la planificación hospitalaria.
 
 profile:
     name: Magdalena Sepúlveda

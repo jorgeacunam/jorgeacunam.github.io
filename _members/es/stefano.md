@@ -16,7 +16,7 @@ publications:
 
 
 teaser: >
-    Stefano Novellani es Profesor Asistente de Investigación de Operaciones en la Universidad de Pisa. Es Ph.D. en Automatic Control Systems and Operations Research de la Universidad de Bolonia e ingeniero industrial de la Universidad de Módena y Reggio Emilia. Su investigación se centra en la optimización combinatoria, los algoritmos exactos y aproximados (incluidas matheurísticas y metaheurísticas), la programación estocástica y su aplicación a problemas reales como el ruteo de vehículos, la distribución de última milla, la optimización con drones, la movilidad compartida y la logística sostenible.
+    Stefano Novellani es Profesor Asistente de Investigación de Operaciones en la Universidad de Pisa. Obtuvo su Ph.D. en Automatic Control Systems and Operations Research en la Universidad de Bolonia y su título de Ingeniero Industrial en la Universidad de Módena y Reggio Emilia. Su investigación se centra en la optimización combinatoria, los algoritmos exactos y aproximados (incluidas matheurísticas y metaheurísticas), la programación estocástica y su aplicación a problemas reales como el ruteo de vehículos, la distribución de última milla, la optimización con drones, la movilidad compartida y la logística sostenible.
 
 profile:
     name: Stefano Novellani, Ph.D.

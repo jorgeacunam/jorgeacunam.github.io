@@ -14,7 +14,7 @@ lastname: Garnham
 publications: 
 
 teaser: >
-    Tomás Garnham es estudiante de magíster en Ingeniería Industrial en la Universidad Adolfo Ibáñez, Chile. Sus intereses de investigación se centran en la optimización de sistemas de salud, en particular en la programación y el ruteo de servicios de atención domiciliaria. Bajo la guía del Dr. Jorge Acuña, trabaja actualmente en la mejora de los procesos logísticos de la atención domiciliaria, con el fin de mejorar los resultados de la atención de los pacientes y optimizar el uso de los recursos.
+    Tomás Garnham es estudiante de magíster en Ingeniería Industrial en la Universidad Adolfo Ibáñez, Chile. Sus intereses de investigación se centran en la optimización de sistemas de salud, en particular en la programación y el ruteo de servicios de atención domiciliaria. Bajo la guía del Dr. Jorge Acuña, trabaja actualmente en la mejora de los procesos logísticos de la atención domiciliaria, con el fin de elevar la calidad de la atención a los pacientes y optimizar el uso de los recursos.
 
 profile:
     name: Tomás Garnham

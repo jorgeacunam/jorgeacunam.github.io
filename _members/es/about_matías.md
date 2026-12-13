@@ -10,7 +10,7 @@ external: true
 
 
 title: Matías 
-description: Estudiante de Pregrado en Investigación Dirigida
+description: Estudiante de Pregrado – Investigación Dirigida
 lastname: Palma
 publications: 
 
@@ -20,7 +20,7 @@ teaser: >
 
 profile:
     name: Matías Palma
-    position: Estudiante de Pregrado en Investigación Dirigida
+    position: Estudiante de Pregrado – Investigación Dirigida
     align: right
     image: matias.jpg
     email: matipalma@alumnos.uai.cl
