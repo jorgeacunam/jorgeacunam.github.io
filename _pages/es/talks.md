@@ -3,7 +3,7 @@ layout: page
 lang: es
 permalink: /talk/
 title: Charlas
-description: Charlas y presentaciones en congresos realizadas por Jorge Acuña y los miembros del HSE Lab. Para conocer otras presentaciones de proyectos, consulta mi <a href="/assets/pdf/Jorge_Acuna_CV_November_2026.pdf">CV haciendo clic AQUÍ</a>.
+description: Charlas y presentaciones en congresos de Jorge Acuña y de los integrantes del HSE Lab. Para conocer otras presentaciones de proyectos, consulta mi <a href="/assets/pdf/Jorge_Acuna_CV_November_2026.pdf">CV haciendo clic AQUÍ</a>.
 nav: true
 nav_order: 3
 ---

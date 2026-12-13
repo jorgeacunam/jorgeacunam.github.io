@@ -14,14 +14,14 @@ nav_order: 8
     <img src="/assets/img/hselab_logo.svg" alt="Logo del HSE Lab" style="width: 72px; height: 72px; margin-right: 16px; flex-shrink: 0;" />
     <div>
     <p class="mb-1"><strong>Organizado por el HSE Lab</strong></p>
-    <p class="mb-0">Académicos, estudiantes de postgrado e invitados del mundo académico y profesional presentan su trabajo en ingeniería de sistemas de salud. ¿Te gustaría presentar? <a href="mailto:jorge.acuna@uai.cl?subject=HSE%20Lab%20Seminar%20Series">Escríbenos</a>.</p>
+    <p class="mb-0">Académicos, estudiantes de postgrado e invitados de la academia y del ámbito profesional presentan su trabajo en ingeniería de sistemas de salud. ¿Te interesa presentar? <a href="mailto:jorge.acuna@uai.cl?subject=HSE%20Lab%20Seminar%20Series">Escríbenos</a>.</p>
     </div>
   </div>
 </div>
 
 ### 2026 – Temporada 1
 
-Cinco sesiones entre octubre y diciembre de 2026, con más de 40 participantes presenciales y en línea solo en la sesión de cierre.
+Cinco sesiones entre octubre y diciembre de 2026. Solo la sesión de cierre reunió a más de 40 participantes, de manera presencial y en línea.
 
 | N.º | Fecha | Expositor(a) | Título | Afiche |
 |---|------|---------|-------|--------|
