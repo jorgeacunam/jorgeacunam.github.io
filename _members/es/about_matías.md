@@ -10,7 +10,7 @@ external: true
 
 
 title: Matías Palma
-description: Investigación Dirigida de Pregrado, UAI
+description: Investigación Dirigida de Pregrado (2025), UAI
 lastname: Palma
 publications: 
 
@@ -20,7 +20,7 @@ teaser: >
 
 profile:
     name: Matías Palma
-    position: Investigación Dirigida de Pregrado, UAI
+    position: Investigación Dirigida de Pregrado (2025), UAI
     align: right
     image: matias.jpg
     email: matipalma@alumnos.uai.cl

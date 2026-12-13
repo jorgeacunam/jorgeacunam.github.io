@@ -24,7 +24,7 @@ profile:
     position: Estudiante de Pregrado – Investigación Dirigida
     align: right
     image: daniel.jpg
-    email: 
+    email: danzapata@alumnos.uai.cl
     phone: 
     website: 
     twitter: 
