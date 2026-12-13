@@ -1,0 +1,22 @@
+# UI strings for the language versions of the site (see `languages` in _config.yml).
+en:
+  locale: en_US
+  site_description: Health Systems Engineering Lab (HSE Lab). Operations research for healthcare decision-making.
+  news: news
+  latest_posts: latest posts
+  selected_publications: selected publications
+  no_news: No news so far...
+  no_talks: No talks so far...
+  last_updated: Last updated
+  language_switch: Language
+es:
+  locale: es_CL
+  site_description: Laboratorio de Ingeniería de Sistemas de Salud (HSE Lab). Investigación de operaciones para la toma de decisiones en salud.
+  news: noticias
+  latest_posts: últimas publicaciones
+  selected_publications: publicaciones seleccionadas
+  no_news: Aún no hay noticias...
+  no_talks: Aún no hay charlas...
+  last_updated: Última actualización
+  language_switch: Idioma
+  months: [ene, feb, mar, abr, may, jun, jul, ago, sept, oct, nov, dic]
