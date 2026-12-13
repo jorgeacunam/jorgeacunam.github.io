@@ -22,7 +22,7 @@ profile:
     position: Undergraduate Directed Research Student
     align: right
     image: daniel.jpg
-    email: 
+    email: danzapata@alumnos.uai.cl
     phone: 
     website: 
     twitter: 

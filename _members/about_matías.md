@@ -9,7 +9,7 @@ external: true
 
 
 title: Matías Palma
-description: Undergraduate Directed Research, UAI
+description: Undergraduate Directed Research (2025), UAI
 lastname: Palma
 publications: 
 
@@ -19,7 +19,7 @@ teaser: >
 
 profile:
     name: Matías Palma
-    position: Undergraduate Directed Research, UAI
+    position: Undergraduate Directed Research (2025), UAI
     align: right
     image: matias.jpg
     email: matipalma@alumnos.uai.cl
