@@ -60,6 +60,12 @@ on:
 permissions:
   contents: write
 
+# Only one deploy at a time; a newer push cancels an older in-progress run,
+# so the most recent commit always ends up on gh-pages.
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
