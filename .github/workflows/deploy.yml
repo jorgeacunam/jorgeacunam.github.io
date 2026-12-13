@@ -90,6 +90,8 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+      - name: Remove duplicated assets from language copies 🌐
+        run: rm -rf _site/es/assets
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
