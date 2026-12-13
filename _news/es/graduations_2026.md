@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-¡Felicitaciones a **Daniela Cantariño** y **Mariana Arriz-Jorquiera**, quienes obtuvieron su grado de Ph.D. en la University of South Florida, con la codirección del profesor Jorge Acuña!
+¡Felicitaciones a **Daniela Cantariño** y **Mariana Arriz-Jorquiera**, quienes completaron su doctorado (Ph.D.) en la University of South Florida bajo la codirección del profesor Jorge Acuña!

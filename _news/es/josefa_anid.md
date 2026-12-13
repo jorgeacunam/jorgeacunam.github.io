@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-La estudiante de magíster **[Josefa Bravo](/team.html)** se adjudicó la Beca de Magíster Nacional de [ANID](https://www.anid.cl), obteniendo el décimo lugar a nivel nacional.
+La estudiante de magíster **[Josefa Bravo](/team.html)** se adjudicó la Beca de Magíster Nacional de [ANID](https://www.anid.cl), ubicándose en el décimo lugar a nivel nacional.
