@@ -18,7 +18,7 @@ The Health Systems Engineering Lab (HSE Lab) was created to bridge the gap betwe
 
 ---
 ### Mission
-To foster and strengthen collaboration between the health sector and engineering research; to promote the development of translational research to improve efficiency and effectiveness in healthcare systems; and to offer training opportunities to engineers and healthcare professionals by encouraging the development of innovative solutions with a focus on research.
+To foster and strengthen collaboration between the healthcare sector and engineering research; to advance translational research that improves the efficiency and effectiveness of care delivery; and to offer training opportunities to engineers and practitioners, encouraging the development of innovative, research-driven solutions.
 
 ---
 #### Vision
