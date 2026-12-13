@@ -2,26 +2,24 @@
 layout: about
 permalink: /members/about_matias
 inline: false
-group: Undergraduate Students
-group_rank: 3
-group_order: 1
+group: Alumni
+group_rank: 5
+group_order: 7
 external: true
 
 
-title: Matías 
-description: Undergraduate Directed Research Student
+title: Matías Palma
+description: Undergraduate Directed Research, UAI
 lastname: Palma
 publications: 
 
 
 teaser: >
-    Matías Palma Escobar is a fourth-year Civil Industrial Engineering student at Universidad Adolfo Ibáñez in Chile. He is passionate about applied mathematics and decision sciences, with a strong interest in robust optimization and its real-world applications. His current work develops models to handle uncertainty in complex systems, improving efficiency and reliability in resource allocation. Working alongside Agostino Ansaldo (Master’s student in Industrial Engineering) and under the supervision of Prof. Jorge Acuña, he focuses on the assignment and scheduling of surgical services to enhance efficiency and patient outcomes, exploring advanced optimization methods for better, data-driven decisions.
-
-
+    Matías Palma Escobar is a Civil Industrial Engineering student at Universidad Adolfo Ibáñez in Chile, passionate about applied mathematics and decision sciences, with a strong interest in robust optimization and its real-world applications. At the HSE Lab, he worked alongside Agostino Ansaldo (Master's student in Industrial Engineering) under the supervision of Prof. Jorge Acuña on the assignment and scheduling of surgical services, developing optimization models that handle uncertainty to improve efficiency and patient outcomes.
 
 profile:
     name: Matías Palma
-    position: Undergraduate Directed Research Student
+    position: Undergraduate Directed Research, UAI
     align: right
     image: matias.jpg
     email: matipalma@alumnos.uai.cl
