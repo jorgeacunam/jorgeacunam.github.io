@@ -3,7 +3,7 @@ layout: page
 lang: es
 permalink: /teaching/
 title: Docencia
-description: A continuación se presenta una selección de los cursos que he impartido en los últimos años. Para conocer otros cursos y más detalles sobre mi experiencia docente, te invito a consultar mi <a href="/assets/pdf/Jorge_Acuna_CV_November_2026.pdf">CV haciendo clic AQUÍ</a>.
+description: A continuación se presenta una selección de los cursos que he impartido en los últimos años. Para conocer otros cursos y más detalles sobre mi experiencia docente, te invito a consultar mi <a href="/assets/pdf/Jorge_Acuna_CV_December_2026.pdf">CV haciendo clic AQUÍ</a>.
 nav: true
 nav_order: 6
 ---
