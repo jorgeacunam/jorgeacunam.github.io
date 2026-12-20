@@ -2,7 +2,7 @@
 layout: page
 permalink: /talk/
 title: Talks
-description: Talks and conference presentations given by Jorge Acuña and HSE Lab members. For further project talks, check my <a href='https://jorgeacunam.github.io/assets/pdf/Jorge_Acuna_CV_November_2026.pdf'>CV by clicking HERE</a>.
+description: Talks and conference presentations given by Jorge Acuña and HSE Lab members. For further project talks, check my <a href='https://jorgeacunam.github.io/assets/pdf/Jorge_Acuna_CV_December_2026.pdf'>CV by clicking HERE</a>.
 nav: true
 nav_order: 3
 ---
