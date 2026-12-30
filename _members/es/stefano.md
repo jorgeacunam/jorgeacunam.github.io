@@ -5,7 +5,7 @@ permalink: /members/stefano
 inline: false
 group: Académicos
 group_rank: 1
-group_order: 4
+group_order: 7
 external: true
 
 

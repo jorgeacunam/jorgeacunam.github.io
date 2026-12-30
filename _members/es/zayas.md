@@ -5,7 +5,7 @@ permalink: /members/zayas
 inline: false
 group: Académicos
 group_rank: 1
-group_order: 5
+group_order: 8
 external: true
 
 
